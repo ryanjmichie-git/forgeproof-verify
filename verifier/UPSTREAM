@@ -1,4 +1,4 @@
 repo=ryanjmichie-git/forgeproof-plugin
-ref=0ff2c0dd0dc1020b4c75ca6df3d056345b04aeab
+ref=v1.4.1
 path=skills/run/scripts/forgeproof.py
 sha256=d467adc0e046996493bbbf31a65111f92bc32914a3b8f7505f136143443f0197
